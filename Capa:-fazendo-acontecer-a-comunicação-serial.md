@@ -9,7 +9,7 @@ A **finalidade do trabalho** é produzir um material para auto-aprendizado, send
 
 ***
 **Nível Iniciante**
-- Capítulo 1: Isolado
+- Capítulo 1: Isolado numa ilha
 - Capítulo 2: RS-232
 - Capítulo 3: RS-485
 
