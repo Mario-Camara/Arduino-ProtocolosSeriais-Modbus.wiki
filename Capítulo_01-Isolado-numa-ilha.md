@@ -12,16 +12,20 @@ njkklçkfçlka
 
 *** 
 
-##1.2. DEFINIÇÔES
+## 1.2. DEFINIÇÔES
 
-njkklçkfç lkahhhklhnfa knklkljnfa slknlknlkasf 
+njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf 
+
 
 ***
 ### 1.2.1. O que é barramento?
 
-***
-###1.2.2. O que é protocolo?
+njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf 
 
+***
+### 1.2.2. O que é protocolo?
+
+njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf njkk lçkfç lkahhhklhnfa knklkljnfa slknlknlkasf 
 
 ***
 ## 1.3 CARACTERÍSTICAS
