@@ -5,3 +5,18 @@ A ideia é tratar sobre as interfaces de comunicações do Arduino, na medida do
 
 > 👍 **Siga o roteiro**: leia primeiro todo capítulo, depois mergulhe fundo navegando pelos _links_.
 
+A **finalidade do trabalho** é produzir um material para auto-aprendizado, sendo fruto da coleta de informações e colaborações disponíveis em manuais, artigos e fóruns sobre o assunto. Toda e qualquer citação a produto comercial é pura amostragem do mercado, não representando qualquer vínculo, indicação ou retorno financeiro; aliás, preferencialmente, o foco se voltará a soluções que adotem a filosofia open-source.
+
+***
+**Nível Iniciante**
+- Capítulo 1: Isolado
+- Capítulo 2: RS-232
+- Capítulo 3: RS-485
+
+**Nível Avançado**
+- Capítulo 4: Gateways e/ou conversores
+- Capítulo 5: Integração ao infinito
+
+***
+
+
