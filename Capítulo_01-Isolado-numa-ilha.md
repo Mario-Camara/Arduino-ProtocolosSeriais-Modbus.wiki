@@ -3,7 +3,7 @@
 
 > Ninguém é uma ilha ... **Não mesmo!**
 
-Foi mal, para variar, este é capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se debata, é importante, coloque a mão na massa (🤦‍♂️). 
+Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se debata, é importante, coloque a mão na massa (🤦‍♂️). 
 
 ***
 ## 1.1. OBJETIVOS
