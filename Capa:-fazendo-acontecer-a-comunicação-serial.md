@@ -8,7 +8,7 @@ A ideia é tratar sobre as interfaces de comunicações do Arduino, na medida do
 A **finalidade do trabalho** é produzir um material para auto-aprendizado, sendo fruto da coleta de informações e colaborações disponíveis em manuais, artigos e fóruns sobre o assunto. Toda e qualquer citação a produto comercial é pura amostragem do mercado, não representando qualquer vínculo, indicação ou retorno financeiro; aliás, preferencialmente, o foco se voltará a soluções que adotem a filosofia open-source.
 
 ***
-Fazendo acontecer a comunicação serial
+**Fazendo acontecer a comunicação serial**
 
 **Nível Iniciante**
 - Capítulo 1: Isolado numa ilha
