@@ -8,7 +8,7 @@ Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de su
 ***
 ## 1.1. OBJETIVOS
 
-Este capítulo constará de dois _sketch_. Montaremos uma composição básica de componentes que nos acompanhará do início ao fim desta apostila. Por enquanto, em harmonia com o título do capítulo, não iremos nos preocupar com os protocolos de comunicações, mas estabeleceremos os sensores e atuadores que serão alvos das experimentações. Na primeira montagem adotaremos uma solução clássica, a qual será adaptada para comportar o conceito de registradores (_array_ de variáveis), que trata-se do modo como os dispositivos das redes de automação se entendem.  
+Este capítulo constará de dois _sketch_. Montaremos uma composição básica de componentes (leds, botão e potenciômetro) que nos acompanhará do início ao fim desta apostila. Por enquanto, em harmonia com o título do capítulo, não iremos nos preocupar com os protocolos de comunicações, mas estabeleceremos os sensores e atuadores que serão alvos das experimentações. Na primeira montagem adotaremos uma solução clássica, a qual será adaptada para comportar o conceito de registradores (_array_ de variáveis), que trata-se do modo como os dispositivos das redes de automação se entendem.  
 
 *** 
 
