@@ -3,12 +3,12 @@
 
 > Ninguém é uma ilha ... **Não mesmo!**
 
-Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se debata, é importante, coloque a mão na massa (🤦‍♂️). 
+Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se debata, apesar de mais simplório é importante. Coloque a mão na massa (🤦‍♂️). 
 
 ***
 ## 1.1. OBJETIVOS
 
-njkklçkfçlka
+Este capítulo constará de dois Sketck. Montaremos uma composição básica de componentes que nos acompanhará do início ao fim desta apostila. Por enquanto, em harmonia com o título do capítulo, não iremos nos preocupar com os protocolos de comunicações, mas estabeleceremos os sensores e atuadores que serão alvos das experimentações. Na primeira montagem adotaremos uma solução clássica, a qual será adaptada para comportar o conceito de registradores (array de variáveis), que trata-se do modo como os dispositivos das redes de automação se entendem.  
 
 *** 
 
