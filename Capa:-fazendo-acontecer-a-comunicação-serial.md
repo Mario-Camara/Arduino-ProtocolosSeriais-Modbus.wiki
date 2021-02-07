@@ -12,7 +12,7 @@ A **finalidade do trabalho** é produzir um material para auto-aprendizado, send
 
 **Nível Iniciante**
 - Capítulo 1: Isolado numa ilha
-- Capítulo 2: Protocolos: UART, SPI, I2C e CAN
+- Capítulo 2: Protocolos: UART, SPI, I2C e CANbus
 - Capítulo 3: Modbus Serial e Modbus Ethernet
 
 **Nível Avançado**
