@@ -8,7 +8,8 @@ Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de su
 ***
 ## 1.1. OBJETIVOS
 
-Este capítulo constará de dois _sketch_. Será montado um esquema básico de componentes (leds, botão e potenciômetro) sobre o Arduino que nos acompanharão do início ao fim desta apostila. Por enquanto, em harmonia com o título deste capítulo, não iremos nos preocupar com os protocolos de comunicações, mas estabeleceremos os sensores e atuadores que serão alvos das experimentações. Na primeira montagem adotaremos uma solução clássica, a qual será adaptada para comportar o conceito de registradores declarados (array_ de variáveis: Coil, Discrete Input, Input Reegister e Holding Register), que trata-se da sistemática como os dispositivos das redes de automação se entendem.  
+Este capítulo constará de dois _sketch_. Será montado um esquema básico de componentes (leds, botão e potenciômetro) sobre o Arduino que nos acompanhará do início ao fim desta apostila. Na verdade, desenvolveremos o nosso ambiente ou _protoboard_ de experimentações. 
+Portanto, em harmonia com o título deste capítulo, não iremos nos preocupar com os protocolos de comunicações, mas estabeleceremos os sensores e atuadores que serão palco das experimentações. Na primeira montagem adotaremos uma solução clássica (circuito basicão). Numa segunda etapa será adaptado o _sketch_ para comportar o conceito de registradores declarados (array_ de variáveis: Coil, Discrete Input, Input Register e Holding Register), que trata-se da sistemática de funcionamento comumente utilizada pelas redes de automação.  
 
 *** 
 
