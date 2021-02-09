@@ -15,7 +15,35 @@ Aproveitando a temática protocolos, lanço as seguintes questões: nos µCs, on
 
 Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). Certamente, iremos nos valer das mesmas, diante da alternativa mais penosa de recriarmos a roda com a unha.
 
-Nos capítulos subsequentes, vamos lidar individualmente com os diversos protocolos de comunicação serial, cada qual com suas características próprias que promovem prós e contras para efetivar a interligação.  
+Os protocolos são como uma linguagem comum que o sistema utiliza para entender os dados.
+
+Nos capítulos subsequentes, vamos lidar individualmente com os diversos protocolos de comunicação serial, cada qual com suas características próprias que promovem prós e contras para efetivar a interligação. Os protocolos de comunicações alvos de estudo não se prestam somente para interligar µCs, apesar de ser este o nosso foco. Muitos dispositivos sensores e atuadores utilizam-se destes protocolos para transmitir dados com o microcontrolador, suplantando algumas limitações do simples emprego das GPIO (portas de entrada/saída de propósito geral).
+
+<<<<<<Foto de sensores>>>>>>>>
+
+**Conceitos básicos**
+
+Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit, formando um trem de pulsos binários, representados por 0 (LOW) e 1 (HIGH). No entanto, para que a comunicação se estabeleça alguns critérios básicos devem ser pré-definidos: (i) modo de transmissão (simplex, half-duplex ou duplex); (ii) sincronismo (síncrono ou assíncrono); (iii) parâmetros de transmissão (baudrate, framing, bits start/stop, controle de erro); (iv) endereçamento (remetente e destinatário).
+
+**Modo Simplex:** no modo simplex, qualquer meio, ou seja, o remetente ou o receptor, pode estar ativo ao mesmo tempo. Portanto, se o remetente está transmitindo os dados, o receptor só pode aceitar e vice-versa. Portanto, o método simplex é uma técnica de comunicação unilateral. Os exemplos bem conhecidos de método simplex são Televisão e Rádio.
+
+**Modo Half Duplex:** no método half duplex, tanto o remetente quanto o receptor podem estar ativos, mas não ao mesmo tempo. Portanto, se o remetente está transmitindo, o receptor pode aceitar, mas não pode enviar, e vice-versa. O exemplo mais conhecido de half duplex é a internet, onde o usuário envia uma solicitação de dados e os obtém do servidor.
+
+**Modo Full Duplex:** no modo full duplex, o receptor e o transmissor podem enviar dados um ao outro ao mesmo tempo. O exemplo conhecido é o telefone celular.
+
+**Comunicação Síncrona:**
+
+**Comunicação Assíncrona:**
+
+**Baud Rate:** a taxa de transmissão é a taxa na qual os dados são transferidos entre o transmissor e o receptor na forma de bits por segundo (bps). A "cadência" mais comumente usada é de 9600 bps. Mas há outras opções de taxas, tais como: 1200, 2400, 4800, 57600, 115200. Quanto maior a baud rate, mais dados serão transferidos por vez. Além disso, para a comunicação de dados, a taxa de transmissão deve ser a mesma para o transmissor e o receptor.
+
+**Framing:** o enquadramento refere-se ao número de bits de dados a serem enviados do transmissor para o receptor. O número de bits de dados difere conforme o caso de aplicação. A maior parte do aplicativo usa 8 bits como bits de dados padrão, mas também pode ser selecionado como 5, 6 ou 7 bits.
+
+**Bits Start/Stop:** os bits de sincronização são importantes para selecionar um bloco de dados. Ele informa o início e o fim dos bits de dados. O transmissor definirá os bits de início e de parada para o quadro de dados e o receptor irá identificá-los e realizar correspondente processamento.
+
+**Controle de erros:** o controle de erros desempenha um papel importante durante a comunicação serial, pois existem muitos fatores que afetam e adicionam ruído na comunicação serial. Para se livrar desse erro, os bits de paridade são usados ​​para verificar a paridade par ou ímpar. Portanto, se o quadro de dados contém o número par de 1s, ele é conhecido como paridade par e o bit de paridade no registro é definido como 1. Da mesma forma, se o quadro de dados contém o número ímpar de 1s, ele é conhecido como paridade ímpar e limpa o bit de paridade ímpar no registro.
+
+**Endereçamento:** bem, se o propósito é interligar A e B, é fundamental que os mesmos sejam identificados por meio de algum processo de endereçamento, geralmente efetuado pela designação de um ID (número de identificação) do dispositivo. 
 
 ***
 **Fazendo acontecer a comunicação serial**
