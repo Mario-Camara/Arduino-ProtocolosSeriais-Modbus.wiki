@@ -11,7 +11,7 @@ Vamos começar dessecando a terminologia **protocolo de comunicação serial** e
 
 Aproveitando um gancho do parágrafo anterior, lanço a seguinte questão: nos µCs, onde se encontram os protocolos de comunicações? Sim, reforço a pergunta, onde ficam as regras que estabelecem o modo como se efetuará a troca de dados, seja entre microcontroladores ou dispositivos (sensores e atuadores)?
 
-Como estamos falando de Arduino, as respostas se encontram nos links a seguir (_libraries_): (UART)[https://www.arduino.cc/search?tab=reference&q=uart], (SPI)[https://www.arduino.cc/search?tab=reference&q=spi], I2C, CAN, Modbus, Ethernet. 
+Como estamos falando de Arduino, as respostas se encontram nos links a seguir (_libraries_): [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). 
 
 ***
 **Fazendo acontecer a comunicação serial**
