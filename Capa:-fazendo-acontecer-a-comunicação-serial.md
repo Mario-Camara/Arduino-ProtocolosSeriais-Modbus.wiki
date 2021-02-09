@@ -9,9 +9,13 @@ A **finalidade do trabalho** é produzir um material para auto aprendizado, send
 ***
 Vamos começar dessecando a terminologia **protocolo de comunicação serial** em três partes. Comunicação é de consenso conhecida como a troca de informação entre dois ou mais interlocutores. Em sistemas embarcados, a comunicação significa a troca de dados, num arranjo de bits, entre microcontroladores. Esta troca de bits de dados entre _µC_ é feita respeitando alguma regra previamente definida, tratando-se do protocolo de comunicação. Agora, caso o dado seja enviado de forma serial; isto é, em "fila indiana" (um bit atrás do outro) tem-se um protocolo de comunicação serial. 
 
-Aproveitando um gancho do parágrafo anterior, lanço a seguinte questão: nos µCs, onde se encontram os protocolos de comunicações? Sim, reforço a pergunta, onde ficam as regras que estabelecem o modo como se efetuará a troca de dados, seja entre microcontroladores ou dispositivos (sensores e atuadores)?
+Temos que dedicar algumas linhas ao contraponto da comunicação serial: protocolo de comunicação paralela. Por dedução natural, neste protocolo uma carreira de bits é transmitida simultaneamente, exigindo um barramento com múltiplos fios. Enquadram-se como protocolos de comunicação paralela: ISA, ATA, SCSI, PCI e IEEE-48.   
 
-Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). 
+Aproveitando a temática protocolos, lanço as seguintes questões: nos µCs, onde se encontram os protocolos de comunicações? Sim, reforço a pergunta: onde ficam as regras que estabelecem o modo como se efetuará a troca de dados, seja entre microcontroladores ou dispositivos (sensores e atuadores)?
+
+Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). Certamente, iremos nos valer das mesmas, diante da alternativa de recriarmos a roda com a unha.
+
+Nos capítulos a seguir, 
 
 ***
 **Fazendo acontecer a comunicação serial**
