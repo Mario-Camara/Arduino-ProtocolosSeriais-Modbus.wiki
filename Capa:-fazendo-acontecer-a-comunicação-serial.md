@@ -21,7 +21,7 @@ Nos capítulos subsequentes, vamos lidar individualmente com os diversos protoco
 
 <<<<<<Foto de sensores>>>>>>>>
 
-**Conceitos básicos**
+### Conceitos básicos
 
 Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit, formando um trem de pulsos binários, representados por 0 (LOW) e 1 (HIGH). No entanto, para que a comunicação se estabeleça alguns critérios básicos devem ser pré-definidos: (i) modo de transmissão (simplex, half-duplex ou duplex); (ii) sincronismo (síncrono ou assíncrono); (iii) parâmetros de transmissão (baudrate, framing, bits start/stop, controle de erro); (iv) endereçamento (remetente e destinatário).
 
@@ -46,7 +46,7 @@ Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit,
 **Endereçamento:** bem, se o propósito é interligar A e B, é fundamental que os mesmos sejam identificados por meio de algum processo de endereçamento, geralmente efetuado pela designação de um ID (número de identificação) do dispositivo. 
 
 ***
-**Fazendo acontecer a comunicação serial**
+### Fazendo acontecer a comunicação serial
 
 **Nível Iniciante**
 - Capítulo 1: Isolado numa ilha
