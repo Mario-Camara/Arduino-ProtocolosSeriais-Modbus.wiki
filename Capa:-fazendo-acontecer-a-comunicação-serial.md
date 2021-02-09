@@ -1,13 +1,17 @@
 ## Dos fundamentos teóricos até a indispensável prática.
 ***
 
-A ideia é tratar sobre os protocolos de comunicações do Arduino, tanto abordando os fundamentos teóricos quanto trazendo de arrasto a indispensável prática. Tá legal, mais um conteúdo sobre **protocolo de comunicação serial** em que um Arduino "fala" (:man_facepalming:) com outro microcontrolador ou dispositivo. Sim e não! Vamos discorrer sobre os protocolos \[UART, SPI, I2C, CANbus, Modbus Serial (RS232, RS422 e RS485) e Modbus TCP/IP\] e outros correlatos. No entanto, o diferencial desta abordagem, ao longo de >>>5 (cinco) capítulos<<<, será explicar a razão do emprego dos registradores (variáveis em arrays) e demonstrar o funcionamento na bancada de testes; de modo a contribuir para o constante progresso dos makers rumo ao mundo das redes de automação industriais.
+A ideia é tratar sobre os protocolos de comunicações do Arduino, tanto abordando os fundamentos teóricos quanto trazendo de arrasto a indispensável prática. Tá legal, mais um conteúdo sobre **protocolo de comunicação serial** em que um Arduino "fala" (:man_facepalming:) com outro microcontrolador ou dispositivo. Sim e não! Vamos discorrer sobre os protocolos \[UART, SPI, I2C, CANbus, Modbus Serial (RS232, RS422 e RS485) e Modbus TCP/IP\] e outros correlatos. No entanto, o diferencial desta abordagem, ao longo de ?????5 (cinco) capítulos?????, será explicar a razão do emprego dos registradores (variáveis em arrays) e demonstrar o funcionamento na bancada de testes; de modo a contribuir para o constante progresso dos makers rumo ao mundo das redes de automação industriais.
 
 > 👍 **Siga o roteiro**: leia primeiro todo capítulo, depois mergulhe fundo navegando pelos _links_.
 
 A **finalidade do trabalho** é produzir um material para auto aprendizado, sendo fruto da coleta de informações e colaborações disponíveis em manuais, artigos e fóruns sobre o assunto. Toda e qualquer citação a produto comercial é pura amostragem do mercado, não representando qualquer vínculo, indicação ou retorno financeiro; aliás, preferencialmente, o foco se voltará a soluções que adotem a filosofia _open-source_.
 ***
-Vamos começar dessecando a terminologia **protocolo de comunicação serial** em três partes. Comunicação é de consenso conhecida como a troca de informação entre dois ou mais interlocutores. Em sistemas embarcados, a comunicação significa a troca de dados, num arranjo de bits, entre microcontroladores. Esta troca de bits de dados entre _uC_ é feita respeitando alguma regra previamente definida, tratando-se do protocolo de comunicação. Agora, caso o dado seja enviado de forma serial; isto é, em "fila indiana" (um bit atrás do outro) tem-se um protocolo de comunicação serial. 
+Vamos começar dessecando a terminologia **protocolo de comunicação serial** em três partes. Comunicação é de consenso conhecida como a troca de informação entre dois ou mais interlocutores. Em sistemas embarcados, a comunicação significa a troca de dados, num arranjo de bits, entre microcontroladores. Esta troca de bits de dados entre _µC_ é feita respeitando alguma regra previamente definida, tratando-se do protocolo de comunicação. Agora, caso o dado seja enviado de forma serial; isto é, em "fila indiana" (um bit atrás do outro) tem-se um protocolo de comunicação serial. 
+
+Aproveitando um gancho do parágrafo anterior, lanço a seguinte questão: nos µCs, onde se encontram os protocolos de comunicações? Sim, reforço a pergunta, onde ficam as regras que estabelecem o modo como se efetuará a troca de dados, seja entre microcontroladores ou dispositivos (sensores e atuadores)?
+
+Como estamos falando de Arduino, as respostas se encontram nos links a seguir (_libraries_): (UART)[https://www.arduino.cc/search?tab=reference&q=uart], (SPI)[https://www.arduino.cc/search?tab=reference&q=spi], I2C, CAN, Modbus, Ethernet. 
 
 ***
 **Fazendo acontecer a comunicação serial**
