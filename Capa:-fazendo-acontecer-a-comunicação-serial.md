@@ -15,7 +15,7 @@ Aproveitando a temática protocolos, lanço as seguintes questões: nos µCs, on
 
 Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). Certamente, iremos nos valer das mesmas, diante da alternativa de recriarmos a roda com a unha.
 
-Nos capítulos a seguir, 
+Nos capítulos subsequentes, 
 
 ***
 **Fazendo acontecer a comunicação serial**
