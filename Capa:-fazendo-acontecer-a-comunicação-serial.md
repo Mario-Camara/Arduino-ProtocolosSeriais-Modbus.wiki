@@ -31,9 +31,9 @@ Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit,
 
 **Modo Full Duplex:** no modo full duplex, o receptor e o transmissor podem enviar dados um ao outro ao mesmo tempo. O exemplo conhecido é o telefone celular.
 
-**Comunicação Síncrona:**
+**Comunicação Síncrona:** tem clock.
 
-**Comunicação Assíncrona:**
+**Comunicação Assíncrona:** não tem clock.
 
 **Baud Rate:** a taxa de transmissão é a taxa na qual os dados são transferidos entre o transmissor e o receptor na forma de bits por segundo (bps). A "cadência" mais comumente usada é de 9600 bps. Mas há outras opções de taxas, tais como: 1200, 2400, 4800, 57600, 115200. Quanto maior a baud rate, mais dados serão transferidos por vez. Além disso, para a comunicação de dados, a taxa de transmissão deve ser a mesma para o transmissor e o receptor.
 
