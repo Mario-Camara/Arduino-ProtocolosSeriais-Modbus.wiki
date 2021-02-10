@@ -13,9 +13,9 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 
 Estamos desenvolvendo nosso trabalho sobre a plataforma Arduino UNO; portanto, dispomos dos pinos (RX<-0) e o pino (TX->1) que, em caso de necessidade,  devem ser os designados para efetivar a comunicação serial. É interessante saber que o Arduino possui esta funcionalidade de forma nativa, dispondo de hardware e software dedicados a executar a tarefa de comunicação serial. Portanto, não se faz necessário carregar uma biblioteca específica, a não ser que se precise utilizar um maior número de canais seriais. 
 
-Caso seja necessário implementar maior número de canais de comunicação serial, recorra a biblioteca [<SoftwareSerial.h>](https://www.arduino.cc/en/Reference/SoftwareSerial). 
+Caso seja necessário implementar maior número de canais de comunicação serial, recorra a biblioteca [<SoftwareSerial.h>](https://www.arduino.cc/en/Reference/SoftwareSerial); é claro, não alcançado o mesmo patamar máximo de baud rate.
 
-Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata somente da biblioteca. Precisamos entender um pouco sobre os , também será necessário a acréscimo de um hardware, comumente chamado FTDI, para ajustar o nível de tensão entre a porta TTL (3,3 ou 5 V) e a porta USB do computador. Verifique as especificidades de sua placa, pois conforme o modelo pode dispor de múltiplas portas seriais nativas.  
+Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata somente da biblioteca. Precisamos entender um pouco sobre os níveis de tensão das portas, estamos falando praticamente de hardware. As portas dos microcontroladores trabalham com padrão TTL (3,3 ou 5 V), enquanto os computadores trabalham (a maioria não mais) utilizando o padrão RS232 (12 e -12 V). Portanto, caso se precise interligar dois Arduinos Uno (5 V) tudo bem. já se o propósito for interligar o Arduino a porta serial de um PC, será necessário interpor um conversor (TTL <-> USB), também chamado FTDI. Verifique as especificidades de sua placa, pois conforme o modelo pode dispor de múltiplas portas seriais nativas.  
 
 ***
 ## 1.3. CUIDADOS E RECOMENDAÇÕES
