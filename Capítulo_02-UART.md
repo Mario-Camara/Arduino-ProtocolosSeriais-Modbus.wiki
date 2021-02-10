@@ -11,6 +11,8 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 ***
 ## 1.2. CARACTERÍSTICAS
 
+Estamos desenvolvendo nosso trabalho sobre a plataforma Arduino UNO; portanto, temos os pinos (RX<-0) e o pino (TX->1) que podem ser designados para atender a comunicação serial. É interessante saber que o Arduino possui esta funcionalidade de comunicação de forma nativa, ou seja, não se faz necessário carregar uma biblioteca específica, a não ser que se precise utilizar um maior número de canais seriais. Caso seja necessário implementar maior número de canais de comunicação seriais, recorra a biblioteca [<SoftwareSerial.h>](https://www.arduino.cc/en/Reference/SoftwareSerial).  
+
 ***
 ## 1.3. CUIDADOS E RECOMENDAÇÕES
 
