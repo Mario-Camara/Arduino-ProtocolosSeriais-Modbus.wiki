@@ -31,7 +31,7 @@ Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit,
 
 **Modo Full Duplex:** no modo full duplex, o receptor e o transmissor podem enviar dados um ao outro ao mesmo tempo. O exemplo conhecido é o telefone celular.
 
-**Comunicação Síncrona:** utiliza-se de uma sinalização externa (fio) que estabelece o clock (sincronismo) entre transmissor e receptor.
+**Comunicação Síncrona:** utiliza-se de uma sinalização externa (fio de clock) que estabelece o relógio (sincronismo) entre transmissor e receptor.
 
 **Comunicação Assíncrona:** NÃO utiliza, veja bem, clock externo; o que potencializa a importância das flags start/stop para que o receptor "sincronize" o relógio interno.
 
