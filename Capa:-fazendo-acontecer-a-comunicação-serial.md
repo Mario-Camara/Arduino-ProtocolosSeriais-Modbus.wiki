@@ -33,7 +33,7 @@ Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit,
 
 **Comunicação Síncrona:** utiliza-se de uma sinalização externa (fio) que estabelece o clock (sincronismo) entre transmissor e receptor.
 
-**Comunicação Assíncrona:** NÃO utiliza, veja bem, clock externo; o que potencializa a importância das flags start/stop para que o transmissor e o receptor "sincronizem" o relógio interno.
+**Comunicação Assíncrona:** NÃO utiliza, veja bem, clock externo; o que potencializa a importância das flags start/stop para que o receptor "sincronize" o relógio interno.
 
 **Baud Rate:** a taxa de transmissão é a taxa na qual os dados são transferidos entre o transmissor e o receptor na forma de bits por segundo (bps). A "cadência" mais comumente usada é de 9600 bps. Mas há outras opções de taxas, tais como: 1200, 2400, 4800, 57600, 115200. Quanto maior a baud rate, mais dados serão transferidos por vez. Além disso, para a comunicação de dados, a taxa de transmissão deve ser a mesma para o transmissor e o receptor.
 
