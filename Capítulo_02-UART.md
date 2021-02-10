@@ -7,3 +7,31 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 
 ***
 ## 1.1. OBJETIVOS
+
+***
+## 1.2. CARACTERÍSTICAS
+
+***
+## 1.3. CUIDADOS E RECOMENDAÇÕES
+
+***
+# 2. DESENVOLVIMENTO
+
+***
+## 2.1. HARDWARE NECESSÁRIO
+
+***
+## 2.2. SOFTWARE E BIBLIOTECAS
+
+***
+## 2.3. CONSIDERAÇÕES DIVERSAS
+
+***
+# 3. CONCLUSÂO
+
+***
+## 3.1. REFERÊNCIAS 
+
+
+
+
