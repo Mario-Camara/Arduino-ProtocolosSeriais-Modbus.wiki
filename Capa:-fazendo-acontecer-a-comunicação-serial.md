@@ -1,7 +1,7 @@
 ## Dos fundamentos teóricos até a indispensável prática.
 ***
 
-A ideia é tratar sobre os protocolos de comunicações do Arduino, tanto abordando os fundamentos teóricos quanto trazendo de arrasto a indispensável prática. Tá legal, mais um conteúdo sobre **protocolo de comunicação serial** em que um Arduino "fala" (:man_facepalming:) com outro microcontrolador ou dispositivo. Sim e não! Vamos discorrer sobre os protocolos \[UART, SPI, I2C, CANbus, Modbus Serial (RS232, RS422 e RS485) e Modbus TCP/IP\] e outros correlatos. No entanto, o diferencial desta abordagem, ao longo de ?????5 (cinco) capítulos?????, será explicar a razão do emprego dos registradores (variáveis em arrays) e demonstrar o funcionamento na bancada de testes; de modo a contribuir para o constante progresso dos makers rumo ao mundo das redes de automação industriais.
+A ideia é tratar sobre os protocolos de comunicações do Arduino, tanto abordando os fundamentos teóricos quanto trazendo de arrasto a indispensável prática. Tá legal, mais um conteúdo sobre **protocolo de comunicação serial** em que um Arduino "fala" (:man_facepalming:) com outro microcontrolador ou dispositivo. Sim e não! Vamos discorrer sobre os protocolos \[UART, SPI, I2C/TWI, CANbus, Modbus Serial (RS232, RS422 e RS485) e Modbus TCP/IP\] e outros correlatos. No entanto, o diferencial desta abordagem, ao longo de ?????5 (cinco) capítulos?????, será explicar a razão do emprego dos registradores (variáveis em arrays) e demonstrar o funcionamento na bancada de testes; de modo a contribuir para o constante progresso dos makers rumo ao mundo das redes de automação industriais.
 
 > 👍 **Siga o roteiro**: leia primeiro todo capítulo, depois mergulhe fundo navegando pelos _links_.
 
@@ -13,7 +13,7 @@ Temos que dedicar algumas linhas ao contraponto da comunicação serial: protoco
 
 Aproveitando a temática protocolos, lanço as seguintes questões: nos µCs, onde se encontram os protocolos de comunicações? Sim, reforço a pergunta: onde ficam as regras que estabelecem o modo como se efetuará a troca de dados, seja entre microcontroladores ou dispositivos (sensores e atuadores)?
 
-Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). Certamente, iremos nos valer das mesmas, diante da alternativa mais penosa de recriarmos a roda com a unha.
+Como estamos falando de Arduino, as respostas se encontram nos links a seguir, que apontam para as _libraries_: [UART](https://www.arduino.cc/search?tab=reference&q=uart), [SPI](https://www.arduino.cc/search?tab=reference&q=spi), [I2C/TWI](https://www.arduino.cc/search?q=i2c&tab=reference), [CAN bus](https://www.arduino.cc/search?q=can&tab=reference), [Modbus](https://www.arduino.cc/search?q=modbus&tab=reference), [Ethernet](https://www.arduino.cc/search?q=ethernet&tab=reference). Certamente, iremos nos valer das mesmas, diante da alternativa mais penosa de recriarmos a roda com a unha.
 
 Os protocolos são como uma linguagem comum que o sistema utiliza para entender os dados.
 
@@ -50,7 +50,7 @@ Já sabemos que a comunicação serial se realiza de modo sequencial, bit a bit,
 
 **Nível Iniciante**
 - Capítulo 1: Isolado numa ilha
-- Capítulo 2: Protocolos: UART, SPI, I2C e CANbus
+- Capítulo 2: Protocolos: UART, SPI, I2C/TWI e CANbus
 - Capítulo 3: Modbus Serial e Modbus Ethernet
 
 **Nível Avançado**
