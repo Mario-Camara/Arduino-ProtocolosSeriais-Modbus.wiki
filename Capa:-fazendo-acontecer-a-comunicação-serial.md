@@ -17,7 +17,7 @@ Como estamos falando de Arduino, as respostas se encontram nos links a seguir, q
 
 Os protocolos são como uma linguagem comum que o sistema utiliza para entender os dados.
 
-Nos capítulos subsequentes, vamos lidar individualmente com os diversos protocolos de comunicação serial, cada qual com suas características próprias que promovem prós e contras para efetivar a interligação. Os protocolos de comunicações alvos de estudo não se prestam somente para interligar µCs, apesar de ser este o nosso foco. Muitos dispositivos sensores e atuadores utilizam-se destes protocolos para transmitir dados com o microcontrolador, suplantando algumas limitações do simples emprego das GPIO (portas de entrada/saída de propósito geral).
+Nos capítulos subsequentes, vamos lidar individualmente com os diversos protocolos de comunicação serial, cada qual com suas características próprias que promovem prós e contras para efetivar a interligação. Os protocolos de comunicações alvos de estudo não se prestam somente para interligar µCs, apesar de ser este o nosso foco. Muitos dispositivos sensores e atuadores e, também, _shields_ (acessórios periféricos: cartão SD, receptor GPS, placas ethermet, etc) utilizam-se destes protocolos para transferir dados com o microcontrolador, suplantando algumas limitações do simples emprego das GPIO (portas de entrada/saída de propósito geral).
 
 <<<<<<Foto de sensores>>>>>>>>
 
