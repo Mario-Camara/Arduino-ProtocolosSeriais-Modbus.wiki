@@ -3,7 +3,7 @@
 
 > Ninguém é uma ilha ... **Não mesmo!**
 
-Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se apoquente, apesar de simplório é importante. Coloque a mão na massa (🤦‍♂️) para montar o Arduino UNO "escravo". 
+Foi mal, para variar, este é o capítulo do "_Hello World_"! Mas, sabemos de sua **vital importância** para iniciarmos nossa caminhada. Pois então, não se apoquente, apesar de simplório é importante. Coloque a mão na massa (🤦‍♂️) para preparar o Arduino UNO "escravo". 
 
 ***
 ## 1.1. OBJETIVOS
