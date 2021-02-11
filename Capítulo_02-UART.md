@@ -46,7 +46,7 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 > 6. "01000001 01101100 11110100 00100001" (BIN); ou 
 > 7. "QWzDtCE=" (Base64).
 
-Mais ainda, a formatação de texto trás embutido alguns caracteres especiais que ficam aparentemente invisíveis, tais como: `_carriage return_ (‘\r’, ASCII = 13)";  `_newline_ (‘\n’, ASCII = 10)`; `_tab_ ('\t', ASCII = __)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão.
+Mais ainda, a formatação de texto trás embutido alguns caracteres especiais que ficam aparentemente invisíveis, tais como: `carriage return (‘\r’, ASCII = 13)`;  `newline (‘\n’, ASCII = 10)`; `_tab_ ('\t', ASCII = __)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão.
  
 
 ***
