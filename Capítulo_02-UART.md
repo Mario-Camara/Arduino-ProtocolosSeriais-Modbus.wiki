@@ -38,7 +38,12 @@ Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sig
 ***
 ## 1.3. COMENTÁRIOS E RECOMENDAÇÕES
   
-Revelarei um segredo, só entre nós (🤦‍♂️): UART tem mania de tabela ASCII.
+Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela ASCII**. A razão de ser desta predileção é a legibilidade humana. Diz aí, é mais palatável de ler qual das opções: 
+> 1. "Alô!"; 
+> 2. "41 6C F4 21" (HEX);
+> 3. "65 108 244 33" (DEC); 
+> 4. "01000001 01101100 11110100 00100001" (BIN); ou 
+> 5. "QWzDtCE=" (Base64).
 
 ***
 # 2. DESENVOLVIMENTO
