@@ -26,7 +26,7 @@ Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata 
 Precisamos abordar os parâmetros de configuração do protocolo. Conforme revela a sigla UART (Universal Asynchrounous Receiver/Transmiter) estamos lidando com um protocolo assíncrono. Assim sendo, temos que atentar aos seguintes parâmetros (lembram?):   
 
 ***
-## 1.3. CUIDADOS E RECOMENDAÇÕES
+## 1.3. COMENTÁRIOS E RECOMENDAÇÕES
 
 ***
 # 2. DESENVOLVIMENTO
