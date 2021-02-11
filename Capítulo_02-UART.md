@@ -9,10 +9,10 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 ## 1.1. OBJETIVOS
 - No primeiro capítulo preparamos uma estação de teste (Arduino "escravo").
 - Utilizando-nos da canalização serial - UART - entre dois Arduinos, vamos **interferir nos valores dos registradores do escravo**: 
--- [RW] Coil (bit);
---  [R] Discrete Input;
---  [R] Input Register;
--- [RW] Holding Register (word de 16 bits) do escravo. 
+  - [RW] Coils (bit);
+  -  [R] Discrete Inputs (bit);
+  -  [R] Input Registers (palavra de 16 bits); e
+  - [RW] Holding Registers (palavra de 16 bits). 
 
 ***
 ## 1.2. CARACTERÍSTICAS
