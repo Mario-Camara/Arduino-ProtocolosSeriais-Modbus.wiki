@@ -7,7 +7,7 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 
 ***
 ## 1.1. OBJETIVOS
-- No primeiro capítulo preparamos uma estação de teste (Arduino "escravo").
+- No primeiro capítulo preparamos uma _protoboard_ de teste (Arduino UNO "escravo").
 - Utilizando-nos da canalização serial - **UART** - entre dois Arduinos, vamos **supervisionar (monitorar[R] e controlar[RW]) os valores dos registradores do escravo**: 
   - [RW] Coils (bit);
   -  [R] Discrete Inputs (bit);
