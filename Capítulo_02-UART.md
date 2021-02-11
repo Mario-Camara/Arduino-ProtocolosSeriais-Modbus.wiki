@@ -23,6 +23,8 @@ Caso seja necessário implementar maior número de canais de comunicação seria
 
 Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata somente da biblioteca. Precisamos entender um pouco sobre os níveis de tensão das portas, estamos falando praticamente de camada física. As portas dos microcontroladores trabalham com padrão TTL (3,3 ou 5 V), enquanto os computadores trabalham (a maioria não mais) utilizando o padrão RS232 (± 12 V). Portanto, caso precise interligar dois Arduinos UNO, está tudo bem! Já se o propósito for interligar o Arduino a porta serial de um PC, um CLP (Controlador Lógico Programável) ou outro equipamento (veja o respectivo manual), será necessário interpor um conversor (TTL <-> RS232, RS422, RS485 ou USB).
 
+<,,,,imagem de conversores>>>>>>
+
 Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sigla UART (Universal Asynchrounous Receiver/Transmiter) estamos lidando com um protocolo assíncrono. Assim sendo, temos que atentar MUITO aos seguintes parâmetros, de ambos os lados:   
 - Baud Rate: 
 - Flag START
@@ -31,7 +33,7 @@ Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sig
 - Flag STOP: (1; 1,5 ou 2 bits)
 - Endereçamento: por enquanto, já que temos uma comunicação 1:1, não será preocupação. Só precisamos "cruzar" RX e TX entre as partes.
 
->>>>> imagem do frame<<<<<<<<<<
+<<<<<<<imagem do frame>>>>>>>>>>>>
 
 ***
 ## 1.3. COMENTÁRIOS E RECOMENDAÇÕES
