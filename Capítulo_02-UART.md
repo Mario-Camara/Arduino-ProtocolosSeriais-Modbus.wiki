@@ -7,6 +7,8 @@ Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anter
 
 ***
 ## 1.1. OBJETIVOS
+- No primeiro capítulo preparamos um Arduino de teste ("escravo").
+- Utilizando-nos da canalização serial entre Arduinos, vamos interferir nos valores de registradores: Coil (bit) e Holding Register (word de 16  bits). 
 
 ***
 ## 1.2. CARACTERÍSTICAS
