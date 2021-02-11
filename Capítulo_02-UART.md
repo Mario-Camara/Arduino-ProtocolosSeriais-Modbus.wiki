@@ -42,9 +42,11 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 > 1. "Alô!"; 
 > 2. "41 6C F4 21" (HEX);
 > 3. "65 108 244 33" (DEC); 
-> 4. "01000001 01101100 11110100 00100001" (BIN); ou 
-> 5. "QWzDtCE=" (Base64).
+> 5. "101 154 364 41" (OCT);
+> 6. "01000001 01101100 11110100 00100001" (BIN); ou 
+> 7. "QWzDtCE=" (Base64).
 
+Mais ainda, a formatação de texto trás embutido alguns comandos especiais que ficam aparentemente invisíveis, tais como: "\n" , "\c", "\t". Esta marcações de texto não fazem o menor sentido, caso se esteja estabelecendo a comunicação entre máquinas.   
 ***
 # 2. DESENVOLVIMENTO
 
