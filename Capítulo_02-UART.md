@@ -29,12 +29,15 @@ Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sig
 - Framing
 - Parity: none, even or odd
 - Flag STOP: (1; 1,5 ou 2 bits)
+- Endereçamento: por enquanto, já que temos uma comunicação 1:1, não será preocupação. Só precisamos "cruzar" RX e TX entre as partes.
 
 >>>>> imagem do frame<<<<<<<<<<
 
 ***
 ## 1.3. COMENTÁRIOS E RECOMENDAÇÕES
-  Mania de ASCII \r \n
+  
+Revelarei um segredo, só entre nós (🤦‍♂️): UART tem mania de tabela ASCII.
+
 ***
 # 2. DESENVOLVIMENTO
 
