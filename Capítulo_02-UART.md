@@ -48,7 +48,7 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 
 Mais ainda, a formatação de texto trás embutido alguns caracteres especiais que ficam aparentemente invisíveis, tais como: `carriage return (‘\r’, ASCII = 13 - DEC)`;  `newline (‘\n’, ASCII = 10)`; `horizontal tab ('\t', ASCII = 9)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. 
 
-Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão. Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga mais ou menos o que aparece.
+Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão. Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga (🤦‍♂️), mais ou menos, o que aparece na tela.
  
 
 ***
