@@ -46,7 +46,7 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 > 6. "01000001 01101100 11110100 00100001" (BIN); ou 
 > 7. "QWzDtCE=" (Base64).
 
-Mais ainda, a formatação de texto trás embutido alguns caracteres especiais que ficam aparentemente invisíveis, tais como: "\n", "\c", "\t" e outros. Estas marcações de texto fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. 
+Mais ainda, a formatação de texto trás embutido alguns caracteres especiais que ficam aparentemente invisíveis, tais como: "\n", "\c", "\t" e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. 
  
 ***
 # 2. DESENVOLVIMENTO
