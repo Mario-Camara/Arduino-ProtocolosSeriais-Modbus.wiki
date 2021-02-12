@@ -26,11 +26,11 @@ Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata 
 //////////////imagem de conversores////////////////////
 
 Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sigla UART (Universal Asynchrounous Receiver/Transmiter) estamos lidando com um protocolo assíncrono. Assim sendo, temos que atentar MUITO aos seguintes parâmetros, de ambos os lados:   
-- Baud Rate: 1.200, 2.400, 4.800, 9.600 (padrão), 19.200, 38.400, 57.600 ou 115.200 bps
-- Flag START
-- Framing
+- Baud Rate: 1.200, 2.400, 4.800, 9.600 (padrão), 19.200, 38.400, 57.600 ou 115.200 (bps ou bauds)
+- Flag (ou bit) START: "0" - LOW 
+- Data lenght:  (usual, iniciar a transmissão com o dígito menos significativo - LSB)
 - Parity: none, even or odd
-- Flag STOP: (1; 1,5 ou 2 bits)
+- Flag STOP: "1" - HIGH (1; 1,5 ou 2 bits)
 - Endereçamento: por enquanto, já que temos uma comunicação 1:1 (ponto-a-ponto), não será preocupação. Só precisamos "cruzar" RX e TX entre as partes comunicantes. Não cabe nesta modalidade de comunicação - UART - o conceito mestre-escravo.
 
 ////////////////////imagem do frame/////////////////////
