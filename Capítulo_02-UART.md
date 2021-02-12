@@ -21,7 +21,7 @@ Estamos desenvolvendo nosso trabalho sobre a placa Arduino UNO; assim sendo, dis
 
 Caso seja necessário implementar maior número de canais de comunicação serial, recorra a biblioteca [<SoftwareSerial.h>](https://www.arduino.cc/en/Reference/SoftwareSerial); é claro, não será alcançado o patamar máximo de baud rate, tal como pela serial por hardware. Um ponto interessante, o hardware UART pode estar (i) built-in num único uC; (ii) on-board - caso da placa Arduino UNO; ou (iii) off-board.  Verifique as especificidades de sua placa, pois [conforme o modelo](https://www.arduino.cc/reference/en/language/functions/communication/serial/) pode ser que disponha de múltiplos canais seriais nativas.  
 
-Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata somente da biblioteca. Precisamos entender um pouco sobre os níveis lógico - tensão elétrica de operação das portas, estamos falando praticamente de camada física. As portas dos microcontroladores trabalham com padrão TTL (3,3 ou 5 volts), enquanto os computadores trabalham (a maioria não mais, pois os conectores DB9 e DB25 se aposentaram) utilizando o padrão RS-232 (± 12 V).
+Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata somente da biblioteca. Precisamos entender um pouco sobre os níveis lógico - tensão elétrica de operação das portas, estamos falando praticamente de camada física. As portas dos microcontroladores trabalham com padrão TTL (nível lógico 3,3 ou 5 volts), enquanto os computadores trabalham utilizando o padrão RS-232 (± 12 V com lógica invertida). Um adendo, o pessoal da velha guarda, não espere encontrar os conectores DB9 e DB25, pois estes já se aposentaram. 
 
 //////////////imagem de níveis lógicos UART e RS-232////////////////////
 
