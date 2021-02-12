@@ -25,7 +25,7 @@ Agora, preciso que você esteja alerta. Conforme sua necessidade, não se trata 
 
 //////////////imagem de níveis lógicos UART e RS-232////////////////////
 
-Portanto, caso precise interligar dois Arduinos UNO, está tudo bem! Já se o propósito for interligar o Arduino a porta serial de um PC, um CLP (Controlador Lógico Programável) ou outro equipamento (veja o respectivo manual), será necessário interpor um adaptador (TTL <-> RS-232, RS-422, RS-485 ou USB). Que tal colocar neste contexto a fibra ótica? É boa a hora de separar o joio do trigo: uma coisa são os adaptadores para ajustar níveis lógicos (camada física: TTL, RS-232, RS-422, RS-485 ou FO); outra coisa são os inúmeros protocolos (UART, CAN, Modbus, NMEA, SATA), que nos fazem, por vezes, recorrer aos conversores. É muito comum se confundir.
+Portanto, caso precise interligar dois Arduinos UNO, está tudo bem! Já se o propósito for interligar o Arduino a porta serial de um PC, um CLP (Controlador Lógico Programável) ou outro equipamento (veja o respectivo manual), será necessário interpor um adaptador (TTL <-> RS-232, RS-422, RS-485 ou USB). Que tal colocar neste contexto a fibra ótica? É boa a hora de separar o joio do trigo: uma coisa são os adaptadores para ajustar níveis lógicos (padrão de camada física: TTL, RS-232, RS-422, RS-485 ou FO); outra coisa são os inúmeros protocolos de comunicações (UART, CAN, Modbus, NMEA, SATA), que nos fazem, por vezes, recorrer aos conversores. Fique ligado, é muito comum se confundir.
 
 //////////////imagem de adaptadores////////////////////
 
