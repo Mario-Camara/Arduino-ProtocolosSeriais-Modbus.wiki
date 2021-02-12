@@ -67,10 +67,14 @@ Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que no
 # 3. CONCLUSÃO
 
 A cada capítulo é interessante reforçar as características do protocolo estudado em comparação aos demais.  
----|---|---|---
-|UART|I2C|SPI
-Complexidade|Simples|Vários dispositivos|Complexo
-Velocidade|Lento|Rápidp|Mais rápido
+||**UART**|I2C|SPI|
+|---|---|---|---|
+|Complexidade|**Simples**|Vários dispositivos|Complexo|
+|Velocidade|**Lento**|Rápidp|Mais rápido|
+|Dispositivos|2|Até 128|Muitos, mas limitado pelo número de CS|
+|Número de fios (com GND)|3|3|5 (no mínimo)|
+|Mestre/Escravo|Não é o caso|É possível múltiplos mestres/escravos|Único Mestre, possível multiplos escravios|
+|Bibliotecas|Nativa ou <SoftwareSerial.h>|<Wire.h>|<SPI.h>|
 
 ***
 ## 3.1. REFERÊNCIAS 
