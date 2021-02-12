@@ -78,7 +78,7 @@ A cada capítulo é interessante reforçarmos as características do protocolo e
 |Complexidade|**Simples**|Vários dispositivos |Complexo |
 |Velocidade|**Lento** |Rápido |Mais rápido |
 |Dispositivos|**2 (1:1)** |Até 128 (n:n) |Muitos, mas limitado pelo número de CS (1:n) |
-|Número de fios (com GND) |**3 (RX, TX)** |3 (SCL, SDA) |No mínimo 5 (SCK, MISO, MOSI, CS)|
+|Número de fios (com GND) |**3 fios (RX, TX)** |3 fios (SCL, SDA) |No mínimo, 5 fios (SCK, MISO, MOSI, CS)|
 |Mestre/Escravo |**Não é o caso** |É possível múltiplos mestres/escravos |Único Mestre, possível múltiplos escravos |
 |Bibliotecas |**Serial "nativa" ou <SoftwareSerial.h>** |<Wire.h> |<SPI.h> |
 
