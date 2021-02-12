@@ -31,7 +31,7 @@ Abordaremos os parâmetros de configuração do protocolo. Conforme revela a sig
 - Framing
 - Parity: none, even or odd
 - Flag STOP: (1; 1,5 ou 2 bits)
-- Endereçamento: por enquanto, já que temos uma comunicação 1:1 (ponto-a-ponto), não será preocupação. Só precisamos "cruzar" RX e TX entre as partes comunicantes.
+- Endereçamento: por enquanto, já que temos uma comunicação 1:1 (ponto-a-ponto), não será preocupação. Só precisamos "cruzar" RX e TX entre as partes comunicantes. Não cabe nesta modalidade de comunicação - UART - o conceito mestre-escravo.
 
 ////////////////////imagem do frame/////////////////////
 
