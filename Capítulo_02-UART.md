@@ -85,7 +85,7 @@ A cada capítulo é interessante reforçarmos as características do protocolo e
 
 ***
 ## 3.1. REFERÊNCIAS 
-- Fonte primária de informação: [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/), acessado em 12 de fevereiro de 2021.
+- Fonte básica de informação: [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/), acessado em 12 de fevereiro de 2021.
 - 
 
 ***
