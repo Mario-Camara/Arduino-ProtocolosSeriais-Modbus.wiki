@@ -64,7 +64,13 @@ Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que no
 ## 2.3. CONSIDERAÇÕES DIVERSAS
 
 ***
-# 3. CONCLUSÂO
+# 3. CONCLUSÃO
+
+A cada capítulo é interessante reforçar as características do protocolo estudado em comparação aos demais.  
+---|---|---|---
+|UART|I2C|SPI
+Complexidade|Simples|Vários dispositivos|Complexo
+Velocidade|Lento|Rápidp|Mais rápido
 
 ***
 ## 3.1. REFERÊNCIAS 
