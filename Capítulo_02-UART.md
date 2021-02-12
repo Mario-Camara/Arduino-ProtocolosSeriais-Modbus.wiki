@@ -68,7 +68,7 @@ Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que no
 
 A cada capítulo é interessante reforçar as características do protocolo estudado em comparação aos demais.  
 ||**UART**|I2C|SPI|
-|---|---|---|---|
+|---|:---;|---|---|
 |Complexidade|**Simples**|Vários dispositivos |Complexo |
 |Velocidade|**Lento** |Rápido |Mais rápido |
 |Dispositivos|**2 (1:1)** |Até 128 (n:n) |Muitos, mas limitado pelo número de CS (1:n) |
