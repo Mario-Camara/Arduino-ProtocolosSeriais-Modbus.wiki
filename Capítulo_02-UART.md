@@ -76,11 +76,13 @@ A cada capítulo é interessante reforçar as características do protocolo estu
 |Mestre/Escravo |**Não é o caso** |É possível múltiplos mestres/escravos |Único Mestre, possível múltiplos escravos |
 |Bibliotecas |**Serial "Nativa" ou <SoftwareSerial.h>** |<Wire.h> |<SPI.h> |
 
-***
-***
+
 ***
 ## 3.1. REFERÊNCIAS 
+- Fonte primária de informação: [Arduino Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) acessado em 12 de fevereiro de 2021.
+- 
 
-
-
+***
+***
+***
 
