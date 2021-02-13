@@ -60,7 +60,7 @@ void setup() {
 void loop() {
    //Serial.println("Tabela ASCII");
   for(int i=0; i<255; i++){
-    Serial.println("|ASCII \tDEC \tHEX \tOCT \tBIN |");
+    Serial.println("|ASCII \tDEC \tHEX \tOCT \tBIN  |");
     Serial.print("|");
     Serial.write(i);
     Serial.print("\t" + String(i) + "\t" + String(i, HEX) + "\t" + String(i, OCT) + "\t" + String(i, BIN) + "\n");
