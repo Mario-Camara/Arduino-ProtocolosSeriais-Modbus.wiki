@@ -52,6 +52,43 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 
 Já que a máquina só entende números (O ou 1) e nós precisamos dos caracteres, foi criada uma tabela de conversão (advinha: ASCII), numerada com 255 posições e se distribuiu neste range os caracteres alfabéticos, numéricos e especiais (!@#$%...). Por obra do acaso, o número "7" (meu número da sorte) caiu na posição ASCII(7) = 55 (DEC) ou, caso queira indexar a tabela em hexadecimal, ASCII(7) = 37 (HEX). Brinque de fazer [conversão na tabela ASCII](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html).  
 
+```
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+   //Serial.println("Tabela ASCII");
+  for(int i=0; i<255; i++){
+    Serial.println("|ASCII \tDEC \tHEX \tOCT \tBIN |");
+    Serial.print("|");
+    Serial.write(i);
+    Serial.print("\t" + String(i) + "\t" + String(i, HEX) + "\t" + String(i, OCT) + "\t" + String(i, BIN) + "\n");
+    Serial.println(" -------------------------------------");
+    delay(1000);
+  }
+}
+
+/*... (parte do resultado no monitor serial)
+23:01:39.556 ->  -------------------------------------
+23:01:40.536 -> |ASCII 	DEC 	HEX 	OCT 	BIN |
+23:01:40.583 -> |7	55	37	67	110111
+23:01:40.583 ->  -------------------------------------
+23:01:41.562 -> |ASCII 	DEC 	HEX 	OCT 	BIN |
+23:01:41.609 -> |8	56	38	70	111000
+23:01:41.609 ->  -------------------------------------
+23:01:42.584 -> |ASCII 	DEC 	HEX 	OCT 	BIN |
+23:01:42.631 -> |9	57	39	71	111001
+23:01:42.631 ->  -------------------------------------
+23:01:43.613 -> |ASCII 	DEC 	HEX 	OCT 	BIN |
+23:01:43.659 -> |:	58	3a	72	111010
+23:01:43.659 ->  -------------------------------------
+23:01:44.638 -> |ASCII 	DEC 	HEX 	OCT 	BIN |
+23:01:44.684 -> |;	59	3b	73	111011
+23:01:44.684 ->  -------------------------------------
+...*/
+```
+
 Mais ainda, objetivando o posicionamento de texto, a mensagem costuma trazer embutido alguns caracteres de comando que ficam aparentemente invisíveis, tais como: `carriage return (‘\r’, ASCII(\r) = 13` (referente ao índice em decimal);  `newline (‘\n’, ASCII(\n) = 10)`; `horizontal tab ('\t', ASCII(\t) = 9)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. 
 
 Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão. Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga (🤦‍♂️), mais ou menos, o que apareceu na tela.
