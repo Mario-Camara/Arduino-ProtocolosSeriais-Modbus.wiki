@@ -50,7 +50,7 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 > 6. "01000001 01101100 11110100 00100001" (BIN); ou 
 > 7. "QWzDtCE=" (Base64).
 
-Já que a máquina só entende números (O ou 1) e nós precisamos dos caracteres, foi criada uma tabela de conversão (advinha: ASCII), numerada com 255 posições e se distribuiu neste range os caracteres alfabéticos, numéricos e especiais (!@#$%...). Por obra do acaso, o número "7" (meu número da sorte) caiu na posição ASCII("7") = 55 (DEC) ou, caso queira indexar a tabela em hexadecimal, ASCII("7") = 37 (HEX). Brinque de fazer [conversão na tabela ASCII](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html) ou coloque o Arduino para trabalhar.  
+Já que a máquina só entende números (0 ou 1) e nós precisamos dos caracteres, foi criada uma tabela de conversão (advinha: ASCII), numerada com 255 posições e se distribuiu neste range os caracteres alfabéticos, numéricos e especiais (!@#$%...). Por obra do acaso, o número "7" (meu número da sorte) caiu na posição ASCII("7") = 55 (DEC) ou, caso queira indexar a tabela em hexadecimal, ASCII("7") = 37 (HEX). Brinque de fazer [conversão na tabela ASCII](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html) ou coloque o Arduino para trabalhar.  
 
 ```
 void setup() {
@@ -89,7 +89,7 @@ void loop() {
 ...*/
 ```
 
-Mais ainda, objetivando o posicionamento de texto, a mensagem costuma trazer embutido alguns caracteres de comando que ficam aparentemente invisíveis, tais como: `carriage return (ASCII("\r") = 13` (referente ao índice em decimal);  `newline (ASCII("\n") = 10)`; `horizontal tab (ASCII("\t") = 9)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. Pois então, ao enviar o valor "127<enter>" pelo PuTTY (programa serial), grosseiramente, será remetido pela serial: "49 50 55 10".
+Mais ainda, objetivando o posicionamento de texto, a mensagem costuma trazer embutido alguns caracteres de comando que ficam aparentemente invisíveis, tais como: `carriage return (ASCII("\r") = 13` (referente ao índice em decimal);  `newline (ASCII("\n") = 10)`; `horizontal tab (ASCII("\t") = 9)` e outros. Estas marcações de texto (comandos de formatação) fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. Pois então, ao enviar o valor "241<enter>" pelo PuTTY (programa serial), grosseiramente, será remetido pela serial: "50 52 49 10".
 
 Tranquilo... há disponível uma função `parseInt()` do `objeto Serial` que nos socorrerá nesta questão. Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga (🤦‍♂️), mais ou menos, o que apareceu na tela.
  
