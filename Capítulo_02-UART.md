@@ -50,7 +50,7 @@ Revelarei um segredo, só entre nós (🤦‍♂️): **UART tem mania de tabela
 > 6. "01000001 01101100 11110100 00100001" (BIN); ou 
 > 7. "QWzDtCE=" (Base64).
 
-Já que a máquina só entende números (O ou 1) e nós precisamos dos caracteres, foi criada uma tabela de conversão (advinha: ASCII), numerada com 255 posições e se distribuiu neste range os caracteres alfabéticos, numéricos e especiais (!@#$%...). Por obra do acaso, o número "7" (meu número da sorte) caiu na posição ASCII(7) = 55 (DEC) ou, caso queira indexar a tabela em hexadecimal, ASCII(7) = 37 (HEX). Brinque de fazer [conversão na tabela ASCII](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html).  
+Já que a máquina só entende números (O ou 1) e nós precisamos dos caracteres, foi criada uma tabela de conversão (advinha: ASCII), numerada com 255 posições e se distribuiu neste range os caracteres alfabéticos, numéricos e especiais (!@#$%...). Por obra do acaso, o número "7" (meu número da sorte) caiu na posição ASCII(7) = 55 (DEC) ou, caso queira indexar a tabela em hexadecimal, ASCII(7) = 37 (HEX). Brinque de fazer [conversão na tabela ASCII](https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html) ou coloque o Arduino para trabalhar.  
 
 ```
 void setup() {
