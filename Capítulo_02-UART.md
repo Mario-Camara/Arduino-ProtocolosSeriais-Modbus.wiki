@@ -91,7 +91,7 @@ void loop() {
 
 Mais ainda, objetivando o posicionamento de texto, a mensagem costuma trazer embutido alguns caracteres de comando que ficam aparentemente invisíveis, tais como: `carriage return (ASCII("\r") = 13` (referente ao índice em decimal);  `newline (ASCII("\n") = 10)`; `horizontal tab (ASCII("\t") = 9)` e outros. Estas marcações de texto (comandos de formatação) e outros comandos diversos, que perfazem um total de 32 posições iniciais da tabela,  fazem muito sentido para ajustar os dados na tela; no entanto, caso a intenção seja a comunicação entre máquinas, temos um fator complicador. Pois então, ao enviar o valor "241<enter>" pelo PuTTY (um programa serial _open source_), grosseiramente, será remetido pela serial: "50 52 49 10".
 
-Tranquilo... há disponível uma função [parseInt())](https://www.arduino.cc/reference/en/language/functions/communication/serial/parseint/) do `objeto Serial` que nos socorrerá nesta questão. Em situações que exijam maior refinamento, tem-se a biblioteca [SerialCommands()](https://www.arduino.cc/reference/en/libraries/serialcommands/). Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga (🤦‍♂️), mais ou menos, o que apareceu na tela.
+Tranquilo... há disponível uma função [parseInt()](https://www.arduino.cc/reference/en/language/functions/communication/serial/parseint/) do `objeto Serial` que nos socorrerá nesta questão. Em situações que exijam maior refinamento, tem-se a biblioteca [SerialCommands()](https://www.arduino.cc/reference/en/libraries/serialcommands/). Para virarmos a página, digite num editor de texto qualquer `Alt 241` e me diga (🤦‍♂️), mais ou menos, o que apareceu na tela.
  
 
 ***
