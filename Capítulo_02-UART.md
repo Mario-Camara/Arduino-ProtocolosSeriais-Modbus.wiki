@@ -3,7 +3,7 @@
 
 > Aqui **estamos todos conectados** para sairmos melhores e mais fortes.
 
-Vou começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anterior. Mesmo no capítulo de introdução, que tinha por finalidade desenvolver _sketchs_ isolados, sem  interação com o mundo externo; se liga, houve conexão SIM: entre o Arduino e o PC (IDE Arduino) para carregar o programa. E, surpresa, a comunicação se deu por UART (Universal Asynchrounous Receiver/Transmiter ou Receptor/Transmissor Universal Assíncrono) que se utilizou da ligação USB. Adiante utilizaremos bastante os pinos 0->TX e 1<-RX para estabelecer a comunicação serial; no entanto, é bom saber que há uma concorrência (multiplexação do canal) para emprego da USB.  
+Vamos começar este capítulo fazendo justiça  (🤦‍♂️) ao capítulo anterior. Mesmo no capítulo de introdução, que tinha por finalidade desenvolver _sketchs_ isolados, sem  interação com o mundo externo; se liga, houve conexão SIM: entre o Arduino e o PC (IDE Arduino) para carregar o programa. E, surpresa, a comunicação se deu por UART (Universal Asynchrounous Receiver/Transmiter ou Receptor/Transmissor Universal Assíncrono) que se utilizou da porta USB. Adiante utilizaremos bastante os pinos 0->TX e 1<-RX para estabelecer a comunicação serial; no entanto, é bom saber que há uma concorrência (multiplexação do canal) para emprego da USB.  
 
 ***
 ## 1.1. OBJETIVOS
